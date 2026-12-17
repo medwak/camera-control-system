@@ -1,0 +1,10 @@
+{
+  "cameras": [
+    {"id": "sim0", "driver": "simulated",
+     "options": {"display_name": "Simulated PTZ", "width": 640, "height": 360, "fps": 15},
+     "settings": {"brightness": 0.5, "autofocus": true}},
+    {"id": "usb0", "driver": "opencv", "options": {"source": 0, "display_name": "USB webcam"}},
+    {"id": "gate", "driver": "onvif",
+     "options": {"host": "192.168.1.50", "port": 80, "user": "admin", "password": "changeme"}}
+  ]
+}

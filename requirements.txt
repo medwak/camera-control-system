@@ -1,0 +1,4 @@
+numpy
+opencv-python   # optional: USB/RTSP cameras, MP4 recording
+onvif-zeep      # optional: ONVIF IP cameras (PTZ)
+pytest          # tests

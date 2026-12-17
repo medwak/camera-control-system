@@ -1,0 +1,21 @@
+[project]
+name = "camera-control-system"
+version = "1.0.0"
+description = "Camera control system: simulation and hardware drivers, PTZ, presets, patrols, recording, motion detection, REST API"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+opencv = ["opencv-python"]
+onvif = ["onvif-zeep"]
+dev = ["pytest"]
+
+[project.scripts]
+camctl = "camctl.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["camctl", "camctl.drivers"]
